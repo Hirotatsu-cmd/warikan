@@ -1,0 +1,35 @@
+name: animan_warikan_app   # ← 小文字+アンダースコアのみ。任意でOK
+description: 割り勘計算アプリ（レシートOCR対応）
+version: 0.2.0+2
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_hooks: ^0.20.3
+  hooks_riverpod: ^2.5.0
+  numberpicker: ^2.1.2
+  intl: ^0.19.0
+  google_mlkit_text_recognition: any
+  image_picker: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # 使う場合だけ下2つは残す（不要なら消してOK）
+  flutter_launcher_icons: any
+  msix: any
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: assets/app_icon.png
+  adaptive_icon_background: "#FFFFFF"   # 透過アイコンなら背景色を設定
+  adaptive_icon_foreground: assets/app_icon.png
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/52.jpg      # ← 背景画像を使うなら必須（実ファイルも配置）
